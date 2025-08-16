@@ -1,0 +1,50 @@
+@media (max-width:576px) {
+
+    * {
+        font-size: 17px;
+    }
+
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .home-section{
+
+    }
+
+
+    .logo-cards {
+        padding-top: 10rem;
+        padding-bottom: 2rem;
+        display: grid;
+        grid-template-columns: auto auto;
+
+    }
+
+    .logo-cards .m-img {
+        width: 5rem;
+        height: 6rem;
+    }
+
+    .logo-cards .m-img1,
+    .m-img2 {
+        width: 4rem;
+        height: 3rem;
+    }
+
+    .home-section {
+        height: fit-content;
+    }
+
+    .logo-cards h3 {
+        font-size: 19px;
+    }
+
+    footer{
+        font-size: 12px;
+    }
+}

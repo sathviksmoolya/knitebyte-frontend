@@ -1,0 +1,376 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Macondo&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+@font-face{
+    font-family: 'nicotine';
+    src: url(./fonts/Nicotine\ 400.TTF);
+}
+
+.home-section{
+    background: url(./img/app-link-background.svg) no-repeat center center/cover  ;
+    height: 100vh;
+    width: 100%;
+
+}
+
+.navbar-logo{
+    width: 11rem;
+    padding: 0px 100px;
+}
+
+nav{
+    position: fixed;
+    z-index: 1;
+    width: 100%;
+    background-color: rgb(0, 0, 0,0.12);
+    padding-top: 23px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+ul{
+    display: flex;
+    color: white;
+    list-style: none;
+    padding: 0px 100px;
+}
+
+ul a{
+    text-decoration: none;
+    color: white;
+}
+
+ul li{
+    margin: 0 20px;
+    font-family: "Nunito", sans-serif;
+    font-size: 17px;
+    
+}
+
+.selected{
+    font-weight: bold;
+    color: white;
+}
+
+ul a{
+    color: rgba(255, 255, 255, 0.781);
+}
+
+.home-title h3{
+    font-size: 5em;
+    color: white;
+    font-family: 'nicotine';
+    font-weight: normal;
+    padding-top: 4rem;
+    /* display: block; */
+    /* width: 81rem; */
+}
+ .home-title{
+   padding-top: 30vh;
+   letter-spacing: 1.5px;
+   /* width: 81rem; */
+   /* margin: auto; */
+   text-align: center;
+ }
+
+ .home-buttons{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+
+ }
+
+ .home-buttons h3{
+    color: white;
+    font-size: 1.3rem;
+    margin: 7px;
+    font-weight: 600;
+    
+
+ }
+
+ .home-buttons button{
+    background-color: #FF5672;;
+    width: fit-content;
+    padding: 15px 25px;
+    color: white;
+    font-size: 19px;
+    font-weight: 700;
+    border: none;
+    border-radius: 12px;
+ }
+
+.app-buttons{
+    display: flex;
+    gap: 45px;
+}
+
+.app-btn{
+    transition: all .5s;
+
+}
+
+.app-btn:hover{
+    cursor: pointer;
+    transform: scale(0.9)
+
+}
+
+/* features Styling */
+
+h1{
+ text-align: center;
+ color: #424242;
+ font-size: 55px;
+ font-weight: 700;
+ font-family: "Nunito", sans-serif;
+}
+
+.cards-cont{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.cards{
+    padding: 21px;
+    width: 190px;
+}
+
+.feature-section p{
+    font-family: "Nunito", sans-serif;
+    color: #424242;
+    margin: 40px 0px;
+    text-align: center;
+}
+
+.feature-section{
+    margin-top: 70px;
+    font-size: 20px;
+    height: fit-content;
+}
+
+.feature-img{
+    width: 188px;
+}
+
+.cards-cont{
+    margin: 100px 50px;
+    
+}
+
+/* Banner 1 styling */
+.banner-section1{
+    background: url(./img/banner-1.webp) no-repeat center center/cover;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-section1 h3{
+    font-size: 6em;
+    color: white;
+    font-family: 'nicotine';
+    font-weight: normal;
+
+}
+
+/* banner 2 styling */
+
+.banner-section2{
+    background: url(./img/banner-2.webp) no-repeat center center/cover;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+}
+
+.banner-section2 h3{
+    font-size: 6em;
+    color: white;
+    font-family: 'nicotine';
+    font-weight: normal;
+    width: 68rem;
+    text-align: center;
+}
+
+.banner-section2 button{
+    border-radius: 50px;
+    font-size: 30px;
+    padding: 7px 28px;
+    background: none;
+    color: white;
+    font-weight: 600;
+    font-family: 'nunito';
+    border: 2px solid white;
+    position: absolute;
+    bottom: 100px;
+}
+
+/* social items stylling */
+.social-items{
+    display: grid;
+    /* grid-template-columns: 20% 20% 60%; */
+    grid-template-columns: auto auto auto;
+    margin: 40px 68px;
+    grid-column-gap: 78px;
+}
+
+
+/* social section styling */
+.social-section{
+    /* border: 2px solid red; */
+    padding-top: 50px;
+    font-family: "Nunito", sans-serif;
+    font-size: 20px;
+    width: 100vw;
+    min-height: 100vh;
+}
+
+.social-section .title{
+    font-size: 55px;
+    color: #424242;
+    text-align: center;
+}
+
+
+.foot-title{
+    margin-bottom: 40px;
+    color: #424242;
+    font-size: 30px;
+    font-weight: 700;
+}
+.contact-logo{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.contact-logo1{
+    display: flex;
+    gap: 20px;
+    
+}
+
+span{
+    margin-left: 50px;
+}
+
+.social-section ul {
+    color:#FF5672;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+}
+.social-section ul li{
+    padding: 10px 5px;
+    list-style: disc;
+}
+
+/* quick links stylling */
+.quick-link li{
+    font-size: 20px;
+}
+
+/* email stylling  */
+
+.email{
+    /* border: 2px solid red; */
+    width: 30em;
+}
+
+.email p{
+    line-height: 2em;
+    color: #424242;
+}
+
+.email-tag-icon{
+    position: relative;
+    width: fit-content;
+}
+.email-tag-icon img{
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+}
+
+input::placeholder{
+    padding-left: 30px;
+}
+
+.email input{
+    text-align: left;
+    outline: none;
+    margin-top: 40px;
+    font-size: 24px;
+    width: 500px;
+    padding: 23px 0px ;
+    font-size: 24px;
+    border-radius: 50px;
+    background: none;
+    border: 1px solid black;
+}
+
+/* head office stylling */
+.office p{
+   font-weight: 300;
+}
+
+/* location stylling */
+
+.location li{
+    color: black;
+    font-weight: 300;
+    font-size: 20px;
+}
+
+/* follow u stylling */
+.socials-logo .logo{
+    display: flex;
+    gap: 40px;
+}
+
+.socials-logo{
+    width: fit-content;
+}
+
+/* brand logo styling */
+.connect-logo{
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    position: relative;
+    bottom: 0px;
+
+}
+
+footer{
+    font-family: "Nunito", sans-serif;
+    font-size: 15px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    width: 100%;
+    background: linear-gradient(90deg, #C77BF4 0%, #FF5672 100%);
+    box-shadow: -5px -5px 19px rgba(0, 0, 0, 0.23);
+}

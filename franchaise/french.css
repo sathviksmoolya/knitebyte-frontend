@@ -1,0 +1,315 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Macondo&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+@font-face{
+    font-family: 'nicotine';
+    src: url(../fonts/Nicotine\ 400.TTF);
+}
+
+.home-section{
+
+    height: 100vh;
+    width: 100%;
+
+}
+
+.navbar-logo{
+    width: 11rem;
+    padding: 0px 100px;
+}
+
+nav{
+    position: fixed;
+    z-index: 1;
+    width: 100%;
+    background-color: rgb(0, 0, 0,0.12);
+    padding-top: 23px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+ul{
+    display: flex;
+    color: white;
+    list-style: none;
+    padding: 0px 100px;
+}
+
+ul a{
+    text-decoration: none;
+    color: white;
+}
+
+ul li{
+    margin: 0 20px;
+    font-family: "Nunito", sans-serif;
+    font-size: 17px;
+    
+}
+
+.selected{
+    font-weight: bold;
+    color: white;
+}
+
+ul a{
+    color: rgba(255, 255, 255, 0.781);
+}
+
+.text-style1{
+    font-size: 60px;
+    color:white;
+    font-family: 'nicotine';
+    margin-bottom: 5px;
+    
+}
+
+.text-style2{
+    font-size: 25px;
+    color: white;
+    font-family: 'nicotine';
+    margin-bottom: 5px;
+    
+}
+
+.home-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-section .vedio-play{
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    
+}
+
+.home-section .home-title{
+    position: absolute;
+}
+
+.film{
+    /* z-index: 1; */
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(0, 0, 0,25%);
+    position:absolute;
+}
+
+.home-buttons{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    top: 60%;
+    gap: 20px;
+    margin-top: 3rem;
+}
+
+.home-buttons button{
+    background: #FF5672;
+    padding: 10px 20px;
+    width: 195px;
+    color: white;
+    font-size: 19px;
+    font-weight: 700;
+    border-radius: 40px;
+    border: none;
+    cursor: pointer;
+}
+
+.home-buttons .play{
+    font-size: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.3rem;
+
+}
+
+/* mission vison styling */
+.mission{
+    margin-top: 7rem;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    align-items: center;
+    justify-content: center;
+}
+
+.mission h3{
+    font-size: 34px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 700;
+}
+
+.mission p{
+    font-size: 21px;
+    font-weight: 300;
+    font-family: "Nunito", sans-serif;
+    width: 12px;
+    width: 25rem;
+    text-align: center;
+}
+
+.line{
+    height: 2px;
+    background-color: green;
+}
+
+.mission p:nth-child(2n-1){
+    width: 33rem;
+    margin-bottom: 50px;
+}
+
+hr{
+    height: 2.5px;
+    width: 85vw;
+    background-color: rgb(199, 123, 244);
+    margin: auto;
+    border-radius: 12px;
+}
+
+/* benifits-section stylling */
+.benifits-section{
+    margin: 45px;
+}
+.benifits-section h3{
+    font-family: "Nunito", sans-serif;
+    font-size: 34px;
+
+}
+
+.card-container{
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.cards{
+    width: 300px;
+    text-align: center;
+}
+
+.cards img{
+    height: 80px;
+    width: 80px;
+}
+
+.cards h3{
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.cards p{
+    font-size: 15px;
+    margin: 20px;
+    font-family: "Nunito", sans-serif;
+
+}
+
+/* Apply here styllling */
+.applyhere{
+    margin: 50px 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.applyhere h3{
+    font-size: 34px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 700;
+}
+
+.applyhere h2{
+    font-size: 16px;
+    font-family: "Nunito", sans-serif;
+    font-weight: normal;
+    margin: 15px;
+}
+
+.applyhere img{
+    margin-top: 50px;
+    height: 520px;
+}
+
+.applyhere button{
+    margin-top: 50px;
+    font-family: "Nunito", sans-serif;
+    background: #FF5672;
+    padding: 10px 20px;
+    width: 195px;
+    color: white;
+    font-size: 19px;
+    font-weight: 700;
+    border-radius: 40px;
+    outline: none;
+    border: none;
+}
+
+/*  franchaise section stylling */
+
+.franchaise-section{
+    margin: 50px 0px;
+}
+
+.franchaise-section img{
+    width: 40px;
+    height: 40px;
+}
+
+.franchaise-section h3{
+    margin-bottom: 50px;
+    font-size: 34px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 700;
+    text-align: center;
+}
+
+.french-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6rem;
+
+}
+
+.french-img-card{
+    gap: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.franchaise-section span{
+    font-family: "Nunito", sans-serif;
+    font-size: 17px;
+}
+
+ /* footer stylling  */
+
+ footer{
+    font-family: "Nunito", sans-serif;
+    font-size: 15px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 100%;
+    background: linear-gradient(90deg, #C77BF4 0%, #FF5672 100%);
+    box-shadow: -5px -5px 19px rgba(0, 0, 0, 0.23);
+}

@@ -1,0 +1,103 @@
+@media (max-width:576px){
+
+    *{
+        font-size: 17px;
+    }
+
+    nav{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .home-title h3{
+        font-size: 2rem;
+        text-align: center;
+        word-spacing: 12px;
+
+    }
+
+    .app-buttons img{
+        width: 10rem;
+
+    }
+
+    .app-buttons{
+        gap: 12px;
+    }
+
+    .social-items{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .social-section .title{
+        font-size: 30px;
+    }
+
+    .foot-title{
+        font-size: 20px;
+    }
+
+    .social-items{
+        font-size: 17px;
+    }
+
+    .email input{
+        width: 17rem;
+        height: 4px;
+        
+    }
+
+    input::placeholder{
+        font-size: 15px;
+    }
+
+    .email-tag-icon img{
+        width: 3rem;
+        height: 52px;
+
+    }
+
+    .email{
+        width: fit-content;
+    }
+
+    .banner-section1{
+        font-size: 8px;
+        text-align: center;
+    }
+
+    .banner-section2{
+        background-color: red;
+    }
+    .banner-section2 h3{
+        padding: 12px;
+        width: auto;
+        font-size: 2rem;
+        text-align: center;
+        
+    }
+
+    .email{
+        padding-bottom: 2rem;
+    }
+
+    .office{
+        padding-bottom: 2rem;
+    }
+
+    .social-items{
+        margin: 40px 31px;
+    }
+
+    .socials-logo .logo{
+        gap: 1rem;
+    }
+
+    footer{
+        font-size: 12px;
+    }
+    
+}

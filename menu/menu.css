@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Macondo&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+@font-face{
+    font-family: 'nicotine';
+    src: url(../fonts/Nicotine\ 400.TTF);
+}
+
+.home-section{
+    background: url(./banner.webp) no-repeat center center/cover  ;
+    height:100vh;
+    width: 100%;
+
+}
+
+.navbar-logo{
+    width: 23rem;
+    padding: 0px 100px;
+}
+
+nav{
+    position: fixed;
+    z-index: 1;
+    width: 100%;
+    background-color: rgb(0, 0, 0,0.12);
+    padding-top: 23px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+ul{
+    display: flex;
+    color: white;
+    list-style: none;
+    padding: 0px 100px;
+}
+
+ul a{
+    text-decoration: none;
+    color: white;
+}
+
+ul li{
+    margin: 0 20px;
+    font-family: "Nunito", sans-serif;
+    font-size: 17px;
+    
+}
+
+.selected{
+    font-weight: bold;
+    color: white;
+}
+
+ul a{
+    color: rgba(255, 255, 255, 0.781);
+}
+
+/* cards stylling  */
+
+.logo-cards{
+    /* border: 2px solid red; */
+    padding-top: 12rem;
+    display: grid;
+    row-gap: 12px;
+    grid-template-columns: auto auto auto;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+
+.cards h3{
+    font-family: 'nicotine';
+    font-size: 40px;
+    color: white;
+    font-weight: normal;
+}
+
+.cards .m-img{
+    height: 140px;
+}
+
+.cards .s-img{
+    height: 30px;
+    width: 30px;
+}
+
+.cards{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* border: 2px solid red; */
+    gap: 12px;
+    height: 100%;
+    width: 100%;
+}
+
+footer{
+    font-family: "Nunito", sans-serif;
+    font-size: 15px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 100%;
+    background: linear-gradient(90deg, #C77BF4 0%, #FF5672 100%);
+    box-shadow: -5px -5px 19px rgba(0, 0, 0, 0.23);
+}

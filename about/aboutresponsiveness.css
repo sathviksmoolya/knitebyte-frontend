@@ -1,0 +1,67 @@
+@media (max-width:576px) {
+
+    * {
+        font-size: 17px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .home-section .home-title {
+        width: 100%;
+    }
+
+    .home-section .home-title h1 {
+        /* margin-top: 30%; */
+        margin: 80px 55px 20px 46px;
+        font-size: 1rem;
+        text-align: center;
+        /* word-spacing: 2px; */
+        line-height: 1.9rem;
+        /* margin:  17px; */
+
+    }
+
+    .about-section {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 3rem;
+    }
+
+    .about-section h3{
+        font-size: 2rem;
+    }
+
+    #item1 img {
+        width: 12rem;
+    }
+
+    td:first-child {
+        font-size: 19px;
+    }
+
+    td:nth-child(2) {
+        font-size: 15px;
+    }
+
+    td:nth-child(3) {
+        font-size: 15px;
+    }
+
+    .socials-logo h3{
+        font-size: 2rem;
+    }
+
+    .socials-logo img{
+        width: 2rem;
+        
+    }
+
+    footer{
+        font-size: 12px;
+    }
+}

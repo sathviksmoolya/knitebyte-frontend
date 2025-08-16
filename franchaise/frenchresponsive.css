@@ -1,0 +1,58 @@
+@media (max-width:576px) {
+
+    * {
+        font-size: 17px;
+    }
+
+    video{
+        display: none;
+
+    }
+    nav {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .home-section {
+        background: url(./video-bg.png) no-repeat center center/cover;
+
+    }
+
+    .home-title .text-style1 {
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .home-title .text-style2 {
+        font-size: 17px;
+        text-align: center;
+    }
+
+    .mission p:nth-child(2n-1) {
+        width: fit-content
+    }
+
+    .applyhere img {
+        width: 20rem;
+        height: 250px;
+    }
+
+    .french-img{
+        display: grid;
+        grid-template-columns: auto;
+        gap: 12px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .french-img .french-img-card{
+        width: fit-content;
+    }
+
+    footer{
+        font-size: 12px;
+    }
+
+}
